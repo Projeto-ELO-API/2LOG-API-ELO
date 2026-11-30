@@ -78,8 +78,6 @@ Ampliação dos filtros no gráfico, permitindo análise mais detalhada em rela�
 
 ## 📂 Anexos / Evidências
 
-<a href="[https://www.youtube.com/watch?v=HzqmKhDbvdI](https://youtu.be/51vvlK-FqPE?is=xHe9f6gsI1Acu8J_)" target="_blank">
-
 ## Tratamento de dados (Python)
 Fase inicial 
 <img width="1600" height="673" alt="image" src="https://github.com/user-attachments/assets/9cebab27-f0ca-4769-87b6-4d7a0ad023d5" />
@@ -110,3 +108,4 @@ Fase inicial
 ## PACER
 <img width="995" height="580" alt="image" src="https://github.com/user-attachments/assets/0f6e1a2f-f776-4e8c-ac93-c28036a0bd16" />
 
+https://youtu.be/51vvlK-FqPE?is=xHe9f6gsI1Acu8J_
